@@ -1,0 +1,36 @@
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #C0392B;
+    border-radius: 3px;
+}
+
+/* Animasi fade in */
+.main-content {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Pagination merah */
+.pagination .page-link {
+    color: #C0392B;
+    border-color: #E9ECEF;
+}
+.pagination .page-item.active .page-link {
+    background-color: #C0392B;
+    border-color: #C0392B;
+    color: white;
+}
+.pagination .page-link:hover {
+    color: #922B21;
+    background-color: #FFF5F5;
+}
